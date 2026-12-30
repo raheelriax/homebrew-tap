@@ -1,8 +1,8 @@
 class Breview < Formula
   desc "Review GitHub pull requests next to your own coding agent"
   homepage "https://github.com/raheelriax/breview"
-  url "https://github.com/raheelriax/breview/releases/download/v0.2.0/breview-0.2.0-arm64.tar.gz"
-  sha256 "e6362c3e09afa1301fb628a744e9d45481979e966653844a17796b1652589c0b"
+  url "https://github.com/raheelriax/breview/releases/download/v0.2.1/breview-0.2.1-arm64.tar.gz"
+  sha256 "d3587f91c23afd0e897885eb516bd7f0c26a1653d7f6b10ccf7412da9a4e4481"
   license "MIT"
 
   depends_on arch: :arm64
