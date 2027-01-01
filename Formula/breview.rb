@@ -1,8 +1,8 @@
 class Breview < Formula
-  desc "Review GitHub pull requests next to your own coding agent"
+  desc "Review pull requests next to your own coding agent"
   homepage "https://github.com/raheelriax/breview"
-  url "https://github.com/raheelriax/breview/releases/download/v0.4.0/breview-0.4.0-arm64.tar.gz"
-  sha256 "67f02e308f2d1ad2d820957efb59fcb510e8162706ef933106b17a800d725ca3"
+  url "https://github.com/raheelriax/breview/releases/download/v0.5.0/breview-0.5.0-arm64.tar.gz"
+  sha256 "e34fa62399193f80e5cfcdecb3cedeb5d4296df5a7696e933289021234ba32ba"
   license "MIT"
 
   depends_on arch: :arm64
